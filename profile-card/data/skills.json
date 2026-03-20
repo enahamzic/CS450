@@ -1,0 +1,15 @@
+[
+  { "skill": "HTML+CSS", "level": "Advanced", "color": "#52C2EA" },
+  { "skill": "JavaScript", "level": "Advanced", "color": "#EFD81D" },
+  { "skill": "React", "level": "Advanced", "color": "#60DAFB" },
+  { "skill": "Python", "level": "Advanced", "color": "#306998" },
+  { "skill": "Java", "level": "Intermediate", "color": "#F9A825" },
+  { "skill": "Node.js", "level": "Intermediate", "color": "#6CC24A" },
+  { "skill": "Spring Boot", "level": "Intermediate", "color": "#FF7043" },
+  { "skill": "PostgreSQL", "level": "Intermediate", "color": "#336791" },
+  { "skill": "PHP", "level": "Advanced", "color": "#8892BE" },
+  { "skill": "SQL Databases", "level": "Advanced", "color": "#4DB6AC" },
+  { "skill": "Git & GitHub", "level": "Advanced", "color": "#E84F33" },
+  { "skill": "Data Mining / AI", "level": "Intermediate", "color": "#BA68C8" },
+  { "skill": "React Native", "level": "Beginner", "color": "#00BCD4" }
+]
